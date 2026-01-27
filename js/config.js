@@ -25,6 +25,7 @@ const Config = {
         toastDuration: 3000,
         animationDuration: 300,
         debounceDelay: 300,
+        initialGreeting: 'Welcome to TralaShop! 🚀',
     },
 
     // Pagination

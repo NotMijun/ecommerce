@@ -154,6 +154,13 @@ class TralaShop {
                 } else {
                     this.hideLoadingScreenFallback();
                 }
+
+                // Show initial greeting
+                if (window.Config && window.Config.ui && window.Config.ui.initialGreeting) {
+                    setTimeout(() => {
+                        this.notificationService.info(window.Config.ui.initialGreeting);
+                    }, 500);
+                }
             }, loadingDelay);
 
             // Make app globally available
